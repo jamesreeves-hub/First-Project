@@ -1,0 +1,53 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fafafa;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+p {
+  margin: 0.5em 0;
+}
+
+/* Layout */
+#left {
+  width: 30%;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+
+#left img {
+  width: 80%;
+  border-radius: 8px;
+}
+
+#right {
+  width: 65%;
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 4%;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
