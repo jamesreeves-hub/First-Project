@@ -1,34 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>James Reeves - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>James Reeves • Bio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <img src="https://img.freepik.com/premium-vector/web-developer-logo-template_674356-207.jpg" alt="Profile photo" />
 
 </head>
 <body>
-<header>
-    <h1>James Reeves</h1>
-    <p>I am student on codeacademy, currently learning web development.</p>
+  <div id="page">
+    <header id="site-header">
+      <h1>James Reeves</h1>
+      <p id="role">Student • Web Beginner</p>
+    </header>
 
-     <div id="container">
-    <div id="left">
-    <img src="https://picsum.photos/150" alt="Profile Photo">
+    <main id="layout">
+      <aside id="sidebar">
+        <img id="profile" src="https://img.freepik.com/premium-vector/web-developer-logo-template_674356-207.jpg" alt="Profile photo of Jim" />
+        <div id="quick-info">
+          <p>Email: jim@example.com</p>
+          <p>Location: Codeacademy</p>
+          <p>Portfolio: example.com/jim</p>
+        </div>
+      </aside>
 
+      <section id="content">
+        <section id="about">
+          <h2>About</h2>
+          <p>
+            I’m learning the web stack one brick at a time. I like clean markup,
+            readable CSS, and shipping tiny projects that actually work.
+          </p>
+        </section>
 
-      <p>Email: jereeves12234@gmail.com</p>
-      <p>Location: Milton Keynes, UK</p>
-    </div>
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>HTML (semantic basics)</li>
+            <li>CSS (layout with display, width, margin)</li>
+            <li>Command line baby steps</li>
+          </ul>
+        </section>
 
-     <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript (learning)</li>
-        </ul>
+        <section id="links">
+          <h2>Links</h2>
+          <p>GitHub: github.com/jim</p>
+          <p>LinkedIn: linkedin.com/in/jim</p>
+          <p>Blog: blog.example.com</p>
+        </section>
       </section>
+    </main>
+  </div>
 </body>
 </html>
